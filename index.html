@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple product store built with HTML, CSS and JavaScript.">
+    <title>Product Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="logo" href="#" aria-label="Product Store home">Product<span>Store</span></a>
+            <div class="cart-summary" aria-live="polite">
+                <span class="cart-icon" aria-hidden="true">🛒</span>
+                Cart: <strong id="cart-count">0</strong>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <p class="eyebrow">FIND WHAT YOU NEED</p>
+            <h1>Welcome to Product Store</h1>
+            <p class="intro-text">Browse products, search by name and explore different categories.</p>
+        </section>
+
+        <section class="filters" aria-label="Product filters">
+            <label class="search-box" for="search">
+                <span aria-hidden="true">⌕</span>
+                <input type="search" id="search" placeholder="Search products..." autocomplete="off">
+            </label>
+
+            <label class="category-label" for="category">Category</label>
+            <select id="category">
+                <option value="all">All categories</option>
+            </select>
+        </section>
+
+        <div class="results-row">
+            <p id="results-count">Loading products...</p>
+        </div>
+
+        <section id="products" class="products-grid" aria-live="polite">
+            <p class="message">Loading products...</p>
+        </section>
+    </main>
+
+    <div id="popup" class="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-hidden="true">
+        <div class="popup-content">
+            <button class="close" type="button" aria-label="Close product details">&times;</button>
+            <img id="popup-img" src="" alt="">
+            <div class="popup-info">
+                <p id="popup-category" class="product-category"></p>
+                <h2 id="popup-title"></h2>
+                <p id="popup-desc"></p>
+                <p id="popup-rating" class="rating"></p>
+                <h3 id="popup-price"></h3>
+                <button id="popup-add" class="add-button" type="button">Add to cart</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Student project made with HTML, CSS and JavaScript · Product data from DummyJSON</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
